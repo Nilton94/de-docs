@@ -1,0 +1,11 @@
+#!/bin/bash
+echo -e "\e[1;34m This is bold blue text \e[0m"
+echo -e "\e[0;34m This is blue text \e[0m"
+echo -e "\e[0;44m This is backgroun blue text \e[0m"
+echo -e "\e[1;31m This is red text \e[0m"
+echo -e "\e[1;42m This is green text \e[0m"
+echo -e "\e[1;32m This is green text \e[0m"
+echo -e "\e[0;42m This is green text without bold \e[0m"
+echo -e "\e[1;46m This is cyan text \e[0m"
+echo -e "\e[0;46m This is cyan text without bold \e[0m"
+echo -e "\n0 resets the colour"
